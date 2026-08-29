@@ -1,0 +1,39 @@
+/* src/app/globals.css — Tailwind 4 (CSS-first, без tailwind.config.ts) + тёмная тема §7.1 */
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+/* Моноширинный шрифт по умолчанию для числовых данных */
+@theme {
+  --font-mono:
+    ui-monospace, "SF Mono", SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+}
+
+/* Скроллбар в тёмной теме */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #1f2937;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #374151;
+}
+
+/* Плавные переходы значений при обновлении данных (§9 этап 3) */
+.metric-value {
+  transition: color 300ms ease;
+}
